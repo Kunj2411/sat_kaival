@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My PTC Journey</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <audio id="bg-music" autoplay loop>
+    <source src="music/bg.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Floating Petals Canvas -->
+  <canvas id="petals"></canvas>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>🌸 My PTC Journey 🌸</h1>
+    <p>Started on <b>5th August</b>, and still going strong...</p>
+  </section>
+
+  <!-- Photo Memories -->
+  <section class="memories">
+    <h2>✨ Cherished Memories ✨</h2>
+    <div class="photo-grid">
+      <img src="photos/photo1.jpg" alt="Memory 1">
+      <img src="photos/photo2.jpg" alt="Memory 2">
+      <img src="photos/photo3.jpg" alt="Memory 3">
+      <img src="photos/photo4.jpg" alt="Memory 4">
+      <img src="photos/photo5.jpg" alt="Memory 5">
+      <img src="photos/photo6.jpg" alt="Memory 6">
+      <img src="photos/photo7.jpg" alt="Memory 7">
+    </div>
+  </section>
+
+  <!-- Thank You Note -->
+  <section class="thankyou">
+    <h2>🌟 A Note of Gratitude 🌟</h2>
+    <div id="thank-you-lines"></div>
+  </section>
+
+  <!-- Fun Riddles -->
+  <section class="riddles">
+    <h2>🧩 Fun Activity</h2>
+    <div class="riddle-card">
+      <p id="riddle-question"></p>
+      <div class="riddle-buttons">
+        <button onclick="prevRiddle()">⬅️ Previous</button>
+        <button onclick="showAnswer()">💡 Answer</button>
+        <button onclick="nextRiddle()">➡️ Next</button>
+      </div>
+      <p id="riddle-answer" class="hidden"></p>
+    </div>
+  </section>
+</body>
+</html>
